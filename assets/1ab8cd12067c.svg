@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="784" height="20" viewBox="0 0 784 20" role="img" aria-label="Nov  6  d2r-manager                   Rust case study: Diablo II save migration and stash merges">
-<style>
-text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13.6px; }
-.r { animation: show 1ms 1.746s both; }
-@keyframes show { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-</style>
-<g class="r"><text y="14.6" fill="#f0f6fc"><tspan x="0">Nov</tspan><tspan x="40.8">6</tspan><tspan x="65.28" fill="#4493f8" text-decoration="underline">d2r-manager</tspan><tspan x="310.08">Rust</tspan><tspan x="350.88">case</tspan><tspan x="391.68">study:</tspan><tspan x="448.8">Diablo</tspan><tspan x="505.92">II</tspan><tspan x="530.4">save</tspan><tspan x="571.2">migration</tspan><tspan x="652.8">and</tspan><tspan x="685.44">stash</tspan><tspan x="734.4">merges</tspan></text></g>
-</svg>
