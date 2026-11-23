@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="20" viewBox="0 0 776 20" role="img" aria-label="Nov  6  prompt-context-router         Route prompt keywords to project context files, via hooks">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13.6px; }
+.r { animation: show 1ms 1.762s both; }
+@keyframes show { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="r"><text y="14.6" fill="#f0f6fc"><tspan x="0">Nov</tspan><tspan x="40.8">6</tspan><tspan x="65.28" fill="#4493f8" text-decoration="underline">prompt-context-router</tspan><tspan x="310.08">Route</tspan><tspan x="359.04">prompt</tspan><tspan x="416.16">keywords</tspan><tspan x="489.6">to</tspan><tspan x="514.08">project</tspan><tspan x="579.36">context</tspan><tspan x="644.64">files,</tspan><tspan x="701.76">via</tspan><tspan x="734.4">hooks</tspan></text></g>
+</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="735" height="20" viewBox="0 0 735 20" role="img" aria-label="Nov  6  effect-visual-tutor           Interactive visual lessons for code and architecture">
-<style>
-text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13.6px; }
-.r { animation: show 1ms 1.722s both; }
-@keyframes show { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-</style>
-<g class="r"><text y="14.6" fill="#1f2328"><tspan x="0">Nov</tspan><tspan x="40.8">6</tspan><tspan x="65.28" fill="#0969da" text-decoration="underline">effect-visual-tutor</tspan><tspan x="310.08">Interactive</tspan><tspan x="408">visual</tspan><tspan x="465.12">lessons</tspan><tspan x="530.4">for</tspan><tspan x="563.04">code</tspan><tspan x="603.84">and</tspan><tspan x="636.48">architecture</tspan></text></g>
-</svg>
